@@ -10,28 +10,28 @@ if you are reading the raw Markdown.
 
 Inspect a device in the context of its mesh connections.
 
-[![Topology with selected device screenshot](./images/hobat-topology-selected-device-1600x900-optimized-2026-10-26-thumbnail.png)](./images/hobat-topology-selected-device-1600x900-optimized-2026-10-26.jpg)
+[![Topology with selected device screenshot](./images/hobat-topology-selected-device-2026-12-01-optimized-thumbnail.png)](./images/hobat-topology-selected-device-2026-12-01-optimized.jpg)
 
 ## OTBR diagnostics table
 
 Compare device evidence in the tabular diagnostics view.
 
-[![OTBR diagnostics table screenshot](./images/hobat-otbr-diagnostics-table-2026-10-26-optimized-thumbnail.png)](./images/hobat-otbr-diagnostics-table-2026-10-26-optimized.jpg)
+[![OTBR diagnostics table screenshot](./images/hobat-otbr-diagnostics-table-2026-12-01-optimized-thumbnail.png)](./images/hobat-otbr-diagnostics-table-2026-12-01-optimized.jpg)
 
 ## Health insights
 
 Review the network health assessment and its findings.
 
-[![Health insights screenshot](./images/hobat-health-insights-thumbnail.png)](./images/hobat-health-insights.png)
+[![Health insights screenshot](./images/hobat-health-insights-2026-12-01-optimized-thumbnail.png)](./images/hobat-health-insights-2026-12-01-optimized.jpg)
 
 ## Mobile diagnostics
 
 View device diagnostics in a compact mobile layout.
 
-[![Mobile diagnostics screenshot](./images/hobat-mobile-diagnostics-thumbnail.png)](./images/hobat-mobile-diagnostics.png)
+[![Mobile diagnostics screenshot](./images/hobat-mobile-diagnostics-2026-12-01-optimized-thumbnail.png)](./images/hobat-mobile-diagnostics-2026-12-01-optimized.jpg)
 
 ## Multi-source evidence
 
 Inspect a dataset combining evidence from multiple sources.
 
-[![Multi-source evidence screenshot](./images/hobat-multi-source-evidence-thumbnail.png)](./images/hobat-multi-source-evidence.png)
+[![Multi-source evidence screenshot](./images/hobat-multi-source-evidence-2026-12-01-optimized-thumbnail.png)](./images/hobat-multi-source-evidence-2026-12-01-optimized.jpg)
