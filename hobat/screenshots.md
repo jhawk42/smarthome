@@ -1,6 +1,7 @@
-# Hobat screenshots
+# Screenshots for Hobat 
 
-Desktop and mobile examples of Hobat's network-operator workflows.
+[Hobat](https://github.com/jhawk42/hobat) Desktop and Mobile screenshot examples of network-operator views.
+
 Click a thumbnail to open its full-size image.
 
 [View the rendered gallery on GitHub](https://github.com/jhawk42/smarthome/blob/main/hobat/screenshots.md)
